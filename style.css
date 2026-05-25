@@ -1,0 +1,98 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+
+/* Seletores personalisados */
+/* # = id
+. = class
+: = pseudo-class
+:: = pseudo-element
+> = clildren */
+
+body {
+  background-color: rgba(0, 0, 0, 0.938);
+  /* Tamanho da fonte(font-size) */
+  /* Medidas absolutas(cm, mm, in, pt, pc) */
+
+  /* Medidas Relativas (em, ex, rem, vw, vh, %) */
+  /* 16px geralmente = 1em */
+  color: white;
+  text-align: center;
+  font-family: "Press Start 2P", system-ui, sans-serif;
+  font-weight: 40px;
+  font-style: normal;
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+div {
+  text-align: center;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+  border-width: 4px;
+  border-style: solid;
+  border-color: rgba(39, 76, 238, 0.616);
+  border-radius: 10%; 
+
+  margin-top: -14px;
+  margin-right: 3px;
+  margin-bottom: 20px;
+  margin-left: 10px;
+
+  width: 8%;
+
+  padding-top: 12px;
+  padding-right: 12px;
+  padding-bottom: 12px;
+  padding-left: 12px;
+
+
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 5%;
+  text-align: center;
+}
+h1 {
+  font-family: "Press Start 2P", system-ui, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-bottom: 5%;
+}
+
+#principal {
+  color: rgba(39, 76, 238, 0.616);
+  text-align: center;
+  font-size: 30px;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+@media screen and (max-width: 1020px) {.img1, .img2, .img3, .img4,.img5, .img6, .img7, .img8, .img9, .img10, .img11, .img12{
+
+width: 100px;
+height: auto;
+grid-template-columns: repeat(3, 1fr);
+
+ gap: 20px;
+
+    width: 32%;
+    margin: auto;
+
+    margin-right: 10px;
+    margin-bottom: 10px;
+
+  grid-template-columns: 1fr;
+  }
+}
+
+
+
