@@ -8,12 +8,27 @@
 
 <style>
 
+/* Para mobile < 1020px */
 @media screen and (max-width: 1020px) {
-iframe{
-width: 250px;
-height: auto;
-}  
+
+.video{
+    margin-top: 10px;
+    text-align: center;
 }    
+iframe{
+width: 380px;
+height: 200px;
+}  
+#botao{
+    width: 60px;
+}
+.h2{
+margin-top: 20px;    
+margin-bottom: 10px;
+ font-size: 30px;
+}    
+}
+/* Para computador > 1020px */
 
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 
@@ -51,15 +66,15 @@ img{
 
 <h1>Canal YuriDEV</h1>
     <br>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/zYL7mpHphhQ?si=ptVRpzjgEHLxg6AO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe class="video" width="560" height="315" src="https://www.youtube.com/embed/zYL7mpHphhQ?si=ptVRpzjgEHLxg6AO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <br>
 
-    <a href="https://www.youtube.com/@YuriRDev/videos" target="_blank"> <h2>Assista mais videos no canal do YouTube</h2>
+    <a href="https://www.youtube.com/@YuriRDev/videos" target="_blank"> <h2 class="h2">Assista mais videos no canal do YouTube</h2>
 
 <br>
 <!-- Botao de voltar -->
-    <a href="index.html"> <img src="img/voltar.png" alt="Voltar"> 
+    <a href="index.html"> <img id="botao" src="img/voltar.png" alt="Voltar"> 
 
 </body>
 </html>
